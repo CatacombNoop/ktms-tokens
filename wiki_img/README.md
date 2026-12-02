@@ -63,17 +63,22 @@
 </td>
 
 <td valign="bottom">
+<img src="./AST12.png" width="100" height="100"><br>
+<sup>AST12.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./AST2.png" width="100" height="100"><br>
 <sup>AST2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./AST2_2.png" width="100" height="100"><br>
 <sup>AST2_2.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./AST3.png" width="100" height="100"><br>
 <sup>AST3.png</sup>
@@ -99,13 +104,13 @@
 <sup>AST7.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./AST8.png" width="100" height="100"><br>
 <sup>AST8.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./AST9.png" width="100" height="100"><br>
 <sup>AST9.png</sup>
@@ -131,13 +136,13 @@
 <sup>Domain-of-Battle.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./DP.png" width="100" height="100"><br>
 <sup>DP.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./DP0.png" width="100" height="100"><br>
 <sup>DP0.png</sup>
@@ -163,13 +168,13 @@
 <sup>estel-city.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./estel-city0.png" width="100" height="100"><br>
 <sup>estel-city0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./EST_0.png" width="100" height="100"><br>
 <sup>EST_0.png</sup>
@@ -195,13 +200,13 @@
 <sup>EST_4.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./F0.png" width="100" height="100"><br>
 <sup>F0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./F1.png" width="100" height="100"><br>
 <sup>F1.png</sup>
@@ -227,13 +232,13 @@
 <sup>F13.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./F14.png" width="100" height="100"><br>
 <sup>F14.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./F15.png" width="100" height="100"><br>
 <sup>F15.png</sup>
@@ -259,13 +264,13 @@
 <sup>F19.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./F2.png" width="100" height="100"><br>
 <sup>F2.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./F20.png" width="100" height="100"><br>
 <sup>F20.png</sup>
@@ -291,13 +296,13 @@
 <sup>F24.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./F25.png" width="100" height="100"><br>
 <sup>F25.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./F26.png" width="100" height="100"><br>
 <sup>F26.png</sup>
@@ -323,13 +328,13 @@
 <sup>F3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./F30.png" width="100" height="100"><br>
 <sup>F30.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./F31.png" width="100" height="100"><br>
 <sup>F31.png</sup>
@@ -355,13 +360,13 @@
 <sup>F6.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./F7.png" width="100" height="100"><br>
 <sup>F7.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./F8.png" width="100" height="100"><br>
 <sup>F8.png</sup>
@@ -387,13 +392,13 @@
 <sup>gpmaw.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./ISLAND_MAP.png" width="100" height="100"><br>
 <sup>ISLAND_MAP.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./MagicGun.png" width="100" height="100"><br>
 <sup>MagicGun.png</sup>
@@ -419,13 +424,13 @@
 <sup>Skill_Check_DC_1.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Spark_Container.png" width="100" height="100"><br>
 <sup>Spark_Container.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./STYX.png" width="100" height="100"><br>
 <sup>STYX.png</sup>
@@ -451,13 +456,13 @@
 <sup>SWORDD2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./SWORDD3.png" width="100" height="100"><br>
 <sup>SWORDD3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SWORDD4.png" width="100" height="100"><br>
 <sup>SWORDD4.png</sup>
@@ -483,13 +488,13 @@
 <sup>WMAP.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./WMAP_CUT" width="100" height="100"><br>
 <sup>WMAP_CUT</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./ZLATO.png" width="100" height="100"><br>
 <sup>ZLATO.png</sup>
@@ -515,13 +520,13 @@
 <sup>Z_MD2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Z_MD3.png" width="100" height="100"><br>
 <sup>Z_MD3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Z_MD4.png" width="100" height="100"><br>
 <sup>Z_MD4.png</sup>
@@ -547,6 +552,8 @@
 <sup>Z_MD8.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Z_MD9.png" width="100" height="100"><br>
 <sup>Z_MD9.png</sup>
