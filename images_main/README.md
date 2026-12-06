@@ -3984,6 +3984,11 @@
 </td>
 
 <td valign="bottom">
+<img src="./Starspawn2B.png" width="100" height="100"><br>
+<sup>Starspawn2B.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./Starspawn3.png" width="100" height="100"><br>
 <sup>Starspawn3.png</sup>
 </td>
@@ -4003,13 +4008,13 @@
 <sup>Starspawn6.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./STENM.png" width="100" height="100"><br>
 <sup>STENM.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./STENM2.png" width="100" height="100"><br>
 <sup>STENM2.png</sup>
@@ -4035,13 +4040,13 @@
 <sup>STW3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./STW4.png" width="100" height="100"><br>
 <sup>STW4.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SVERCH.png" width="100" height="100"><br>
 <sup>SVERCH.png</sup>
@@ -4067,13 +4072,13 @@
 <sup>TANYA.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Tanya0.png" width="100" height="100"><br>
 <sup>Tanya0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./TANYA2.png" width="100" height="100"><br>
 <sup>TANYA2.png</sup>
@@ -4099,13 +4104,13 @@
 <sup>tanyechka2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./TATT.png" width="100" height="100"><br>
 <sup>TATT.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./test.png" width="100" height="100"><br>
 <sup>test.png</sup>
@@ -4131,13 +4136,13 @@
 <sup>THC3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./THC34.png" width="100" height="100"><br>
 <sup>THC34.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./THCH.png" width="100" height="100"><br>
 <sup>THCH.png</sup>
@@ -4163,13 +4168,13 @@
 <sup>The_Angry.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./The_Hungry.png" width="100" height="100"><br>
 <sup>The_Hungry.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./The_Lost.png" width="100" height="100"><br>
 <sup>The_Lost.png</sup>
@@ -4195,13 +4200,13 @@
 <sup>TIHO2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./TIHO3.png" width="100" height="100"><br>
 <sup>TIHO3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./TIHOMIR.png" width="100" height="100"><br>
 <sup>TIHOMIR.png</sup>
@@ -4227,13 +4232,13 @@
 <sup>token_1_6.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./token_2_3.png" width="100" height="100"><br>
 <sup>token_2_3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./token_3_1.png" width="100" height="100"><br>
 <sup>token_3_1.png</sup>
@@ -4259,13 +4264,13 @@
 <sup>TRAD2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./TRENT.png" width="100" height="100"><br>
 <sup>TRENT.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./TRGG.png" width="100" height="100"><br>
 <sup>TRGG.png</sup>
@@ -4291,13 +4296,13 @@
 <sup>TRIBE_LZ.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./TRIBE_LZ2.png" width="100" height="100"><br>
 <sup>TRIBE_LZ2.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./TRIBE_LZ3.png" width="100" height="100"><br>
 <sup>TRIBE_LZ3.png</sup>
@@ -4323,13 +4328,13 @@
 <sup>TROLL2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./U0.png" width="100" height="100"><br>
 <sup>U0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./U1.png" width="100" height="100"><br>
 <sup>U1.png</sup>
@@ -4355,13 +4360,13 @@
 <sup>U13.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./U14.png" width="100" height="100"><br>
 <sup>U14.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./U15.png" width="100" height="100"><br>
 <sup>U15.png</sup>
@@ -4387,13 +4392,13 @@
 <sup>U2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./U3.png" width="100" height="100"><br>
 <sup>U3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./U4.png" width="100" height="100"><br>
 <sup>U4.png</sup>
@@ -4419,13 +4424,13 @@
 <sup>U8.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./U9.png" width="100" height="100"><br>
 <sup>U9.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UATi.png" width="100" height="100"><br>
 <sup>UATi.png</sup>
@@ -4451,13 +4456,13 @@
 <sup>UD_Fast.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UD_Magic.png" width="100" height="100"><br>
 <sup>UD_Magic.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UD_NIGHT.png" width="100" height="100"><br>
 <sup>UD_NIGHT.png</sup>
@@ -4483,13 +4488,13 @@
 <sup>ULTS0.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./ULTS1.png" width="100" height="100"><br>
 <sup>ULTS1.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./ULTS2.png" width="100" height="100"><br>
 <sup>ULTS2.png</sup>
@@ -4515,13 +4520,13 @@
 <sup>Und2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Und3.png" width="100" height="100"><br>
 <sup>Und3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Und4.png" width="100" height="100"><br>
 <sup>Und4.png</sup>
@@ -4547,13 +4552,13 @@
 <sup>Und8.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Und9.png" width="100" height="100"><br>
 <sup>Und9.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UNDEAD_0.png" width="100" height="100"><br>
 <sup>UNDEAD_0.png</sup>
@@ -4579,13 +4584,13 @@
 <sup>UNDEAD_4.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UNDEAD_5.png" width="100" height="100"><br>
 <sup>UNDEAD_5.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UNDED0.png" width="100" height="100"><br>
 <sup>UNDED0.png</sup>
@@ -4611,13 +4616,13 @@
 <sup>UNDED12.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UNDED13.png" width="100" height="100"><br>
 <sup>UNDED13.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UNDED2.png" width="100" height="100"><br>
 <sup>UNDED2.png</sup>
@@ -4643,13 +4648,13 @@
 <sup>UNDED55.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UNDED56.png" width="100" height="100"><br>
 <sup>UNDED56.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UNDED57.png" width="100" height="100"><br>
 <sup>UNDED57.png</sup>
@@ -4675,13 +4680,13 @@
 <sup>UNDED8.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UNDED9.png" width="100" height="100"><br>
 <sup>UNDED9.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./unknown.png" width="100" height="100"><br>
 <sup>unknown.png</sup>
@@ -4707,13 +4712,13 @@
 <sup>VAMM.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./VAMP.png" width="100" height="100"><br>
 <sup>VAMP.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Vamp0.png" width="100" height="100"><br>
 <sup>Vamp0.png</sup>
@@ -4739,13 +4744,13 @@
 <sup>Vamppp.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./VAMP_Arc.png" width="100" height="100"><br>
 <sup>VAMP_Arc.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./VAMP_Berserker.png" width="100" height="100"><br>
 <sup>VAMP_Berserker.png</sup>
@@ -4771,13 +4776,13 @@
 <sup>Vamp_low2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Vamp_low3.png" width="100" height="100"><br>
 <sup>Vamp_low3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Vamp_low3_Up.png" width="100" height="100"><br>
 <sup>Vamp_low3_Up.png</sup>
@@ -4803,13 +4808,13 @@
 <sup>VEl.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./VIT.png" width="100" height="100"><br>
 <sup>VIT.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./VIT2.png" width="100" height="100"><br>
 <sup>VIT2.png</sup>
@@ -4835,13 +4840,13 @@
 <sup>Warforged.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Warr.png" width="100" height="100"><br>
 <sup>Warr.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./WFSTC.png" width="100" height="100"><br>
 <sup>WFSTC.png</sup>
@@ -4867,13 +4872,13 @@
 <sup>wiz3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./woe-strider.png" width="100" height="100"><br>
 <sup>woe-strider.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Woin.png" width="100" height="100"><br>
 <sup>Woin.png</sup>
@@ -4899,13 +4904,13 @@
 <sup>WOLF4.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./WR0.png" width="100" height="100"><br>
 <sup>WR0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./WR1.png" width="100" height="100"><br>
 <sup>WR1.png</sup>
@@ -4931,13 +4936,13 @@
 <sup>yo.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Yow.png" width="100" height="100"><br>
 <sup>Yow.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Yuan.png" width="100" height="100"><br>
 <sup>Yuan.png</sup>
@@ -4963,13 +4968,13 @@
 <sup>Yuan4.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Yuan5.png" width="100" height="100"><br>
 <sup>Yuan5.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Yuan6.png" width="100" height="100"><br>
 <sup>Yuan6.png</sup>
@@ -4995,13 +5000,13 @@
 <sup>ZAR2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./ZARR0.png" width="100" height="100"><br>
 <sup>ZARR0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./ZARR1.png" width="100" height="100"><br>
 <sup>ZARR1.png</sup>
@@ -5027,13 +5032,13 @@
 <sup>Zombie00.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Zombie2.png" width="100" height="100"><br>
 <sup>Zombie2.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Zombie3.png" width="100" height="100"><br>
 <sup>Zombie3.png</sup>
@@ -5059,13 +5064,13 @@
 <sup>__EGER.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./__Eger3.png" width="100" height="100"><br>
 <sup>__Eger3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./__Eger4.png" width="100" height="100"><br>
 <sup>__Eger4.png</sup>
@@ -5091,13 +5096,13 @@
 <sup>__FED2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./__FED3.png" width="100" height="100"><br>
 <sup>__FED3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./__FED4.png" width="100" height="100"><br>
 <sup>__FED4.png</sup>
@@ -5123,13 +5128,13 @@
 <sup>__FEDOT3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./__FED_R.png" width="100" height="100"><br>
 <sup>__FED_R.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./__FED_R0.png" width="100" height="100"><br>
 <sup>__FED_R0.png</sup>
@@ -5155,13 +5160,13 @@
 <sup>__FED_R5.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./__FED_R6.png" width="100" height="100"><br>
 <sup>__FED_R6.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./__hanchu.png" width="100" height="100"><br>
 <sup>__hanchu.png</sup>
@@ -5187,13 +5192,13 @@
 <sup>__Roderik.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./__TIHH.png" width="100" height="100"><br>
 <sup>__TIHH.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./__TIHH4.png" width="100" height="100"><br>
 <sup>__TIHH4.png</sup>
@@ -5219,13 +5224,13 @@
 <sup>__TIHO3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./__TIHOMIR.png" width="100" height="100"><br>
 <sup>__TIHOMIR.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./__yeger.png" width="100" height="100"><br>
 <sup>__yeger.png</sup>
@@ -5251,13 +5256,13 @@
 <sup>ИКЩЕРУК.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./ИФЯФ.png" width="100" height="100"><br>
 <sup>ИФЯФ.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Нойр.png" width="100" height="100"><br>
 <sup>Нойр.png</sup>
@@ -5283,13 +5288,13 @@
 <sup>УПук.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Утуьн.png" width="100" height="100"><br>
 <sup>Утуьн.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Утуьн2.png" width="100" height="100"><br>
 <sup>Утуьн2.png</sup>
