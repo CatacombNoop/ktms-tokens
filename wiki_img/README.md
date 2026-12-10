@@ -506,10 +506,22 @@
 </td>
 
 <td valign="bottom">
+<img src="./SP15.png" width="100" height="100"><br>
+<sup>SP15.png</sup>
+</td>
+
+<td valign="bottom">
+<img src="./SP16.png" width="100" height="100"><br>
+<sup>SP16.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./SP2.png" width="100" height="100"><br>
 <sup>SP2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./SP3.png" width="100" height="100"><br>
 <sup>SP3.png</sup>
@@ -520,8 +532,6 @@
 <sup>SP4.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SP5.png" width="100" height="100"><br>
 <sup>SP5.png</sup>
@@ -542,6 +552,8 @@
 <sup>SP8.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./SP9.png" width="100" height="100"><br>
 <sup>SP9.png</sup>
@@ -552,8 +564,6 @@
 <sup>Spark_Container.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./STYX.png" width="100" height="100"><br>
 <sup>STYX.png</sup>
@@ -574,6 +584,8 @@
 <sup>SWORDD.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./SWORDD2.png" width="100" height="100"><br>
 <sup>SWORDD2.png</sup>
@@ -584,8 +596,6 @@
 <sup>SWORDD3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SWORDD4.png" width="100" height="100"><br>
 <sup>SWORDD4.png</sup>
@@ -606,6 +616,8 @@
 <sup>WISE_SHRINE.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./WMAP.jpg" width="100" height="100"><br>
 <sup>WMAP.jpg</sup>
@@ -616,8 +628,6 @@
 <sup>WMAP_CUT</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./ZLATO.png" width="100" height="100"><br>
 <sup>ZLATO.png</sup>
@@ -638,6 +648,8 @@
 <sup>Z_MD10.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Z_MD2.png" width="100" height="100"><br>
 <sup>Z_MD2.png</sup>
@@ -648,8 +660,6 @@
 <sup>Z_MD3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Z_MD4.png" width="100" height="100"><br>
 <sup>Z_MD4.png</sup>
@@ -670,6 +680,8 @@
 <sup>Z_MD7.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Z_MD8.png" width="100" height="100"><br>
 <sup>Z_MD8.png</sup>
