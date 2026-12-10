@@ -469,6 +469,11 @@
 </td>
 
 <td valign="bottom">
+<img src="./SP0.png" width="100" height="100"><br>
+<sup>SP0.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./Spark_Container.png" width="100" height="100"><br>
 <sup>Spark_Container.png</sup>
 </td>
@@ -483,13 +488,13 @@
 <sup>STYX2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./STYX3.png" width="100" height="100"><br>
 <sup>STYX3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SWORDD.png" width="100" height="100"><br>
 <sup>SWORDD.png</sup>
@@ -515,13 +520,13 @@
 <sup>Vilia 2023-06-14-10-56.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Well_Of_Darkness.png" width="100" height="100"><br>
 <sup>Well_Of_Darkness.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./WISE_SHRINE.png" width="100" height="100"><br>
 <sup>WISE_SHRINE.png</sup>
@@ -547,13 +552,13 @@
 <sup>Z_MD0.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Z_MD1.png" width="100" height="100"><br>
 <sup>Z_MD1.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Z_MD10.png" width="100" height="100"><br>
 <sup>Z_MD10.png</sup>
@@ -579,13 +584,13 @@
 <sup>Z_MD5.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Z_MD6.png" width="100" height="100"><br>
 <sup>Z_MD6.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Z_MD7.png" width="100" height="100"><br>
 <sup>Z_MD7.png</sup>
