@@ -1840,6 +1840,11 @@
 </td>
 
 <td valign="bottom">
+<img src="./planer_URL.png" width="100" height="100"><br>
+<sup>planer_URL.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./PLN0.png" width="100" height="100"><br>
 <sup>PLN0.png</sup>
 </td>
@@ -1859,13 +1864,13 @@
 <sup>PLN122.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./PLN2.png" width="100" height="100"><br>
 <sup>PLN2.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./PLN2_0.png" width="100" height="100"><br>
 <sup>PLN2_0.png</sup>
@@ -1891,13 +1896,13 @@
 <sup>PLN3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./PLN32.png" width="100" height="100"><br>
 <sup>PLN32.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./PLN4.png" width="100" height="100"><br>
 <sup>PLN4.png</sup>
@@ -1923,13 +1928,13 @@
 <sup>RND0.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./RND1.png" width="100" height="100"><br>
 <sup>RND1.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./RND2.png" width="100" height="100"><br>
 <sup>RND2.png</sup>
@@ -1955,13 +1960,13 @@
 <sup>RND6.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./RND7.png" width="100" height="100"><br>
 <sup>RND7.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./rpg_stc.png" width="100" height="100"><br>
 <sup>rpg_stc.png</sup>
@@ -1987,13 +1992,13 @@
 <sup>Solditer3.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Solditer3B.png" width="100" height="100"><br>
 <sup>Solditer3B.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SPR.png" width="100" height="100"><br>
 <sup>SPR.png</sup>
@@ -2019,13 +2024,13 @@
 <sup>UND1.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UND2.png" width="100" height="100"><br>
 <sup>UND2.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./VINT_60ft.png" width="100" height="100"><br>
 <sup>VINT_60ft.png</sup>
