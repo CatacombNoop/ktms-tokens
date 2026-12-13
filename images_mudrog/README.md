@@ -1845,6 +1845,11 @@
 </td>
 
 <td valign="bottom">
+<img src="./Planer_Tank_7x3.png" width="100" height="100"><br>
+<sup>Planer_Tank_7x3.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./planer_trp.png" width="100" height="100"><br>
 <sup>planer_trp.png</sup>
 </td>
@@ -1859,13 +1864,13 @@
 <sup>Planer_Tr_7x3B.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Planer_Tr_7x4.png" width="100" height="100"><br>
 <sup>Planer_Tr_7x4.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Planer_Tr_8x3.png" width="100" height="100"><br>
 <sup>Planer_Tr_8x3.png</sup>
@@ -1891,13 +1896,13 @@
 <sup>PLN12.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./PLN122.png" width="100" height="100"><br>
 <sup>PLN122.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./PLN2.png" width="100" height="100"><br>
 <sup>PLN2.png</sup>
@@ -1923,13 +1928,13 @@
 <sup>PLN2_4.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./PLN3.png" width="100" height="100"><br>
 <sup>PLN3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./PLN32.png" width="100" height="100"><br>
 <sup>PLN32.png</sup>
@@ -1955,13 +1960,13 @@
 <sup>PTRK.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./RND0.png" width="100" height="100"><br>
 <sup>RND0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./RND1.png" width="100" height="100"><br>
 <sup>RND1.png</sup>
@@ -1987,13 +1992,13 @@
 <sup>RND5.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./RND6.png" width="100" height="100"><br>
 <sup>RND6.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./RND7.png" width="100" height="100"><br>
 <sup>RND7.png</sup>
@@ -2019,13 +2024,13 @@
 <sup>Solditer2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Solditer3.png" width="100" height="100"><br>
 <sup>Solditer3.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./Solditer3B.png" width="100" height="100"><br>
 <sup>Solditer3B.png</sup>
@@ -2051,13 +2056,13 @@
 <sup>UND0.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./UND1.png" width="100" height="100"><br>
 <sup>UND1.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./UND2.png" width="100" height="100"><br>
 <sup>UND2.png</sup>
@@ -2083,6 +2088,8 @@
 <sup>YAG1.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./КФЕ2.png" width="100" height="100"><br>
 <sup>КФЕ2.png</sup>
