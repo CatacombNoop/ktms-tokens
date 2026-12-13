@@ -80,38 +80,6 @@
 </td>
 
 <td valign="bottom">
-<img src="./0PMC_SVC0A.png" width="100" height="100"><br>
-<sup>0PMC_SVC0A.png</sup>
-</td>
-
-<td valign="bottom">
-<img src="./0PMC_SVC0B.png" width="100" height="100"><br>
-<sup>0PMC_SVC0B.png</sup>
-</td>
-
-<td valign="bottom">
-<img src="./0PMC_SVC0C.png" width="100" height="100"><br>
-<sup>0PMC_SVC0C.png</sup>
-</td>
-
-<td valign="bottom">
-<img src="./0PMC_SVC0D.png" width="100" height="100"><br>
-<sup>0PMC_SVC0D.png</sup>
-</td>
-
-<td valign="bottom">
-<img src="./0PMC_SVC0E.png" width="100" height="100"><br>
-<sup>0PMC_SVC0E.png</sup>
-</td>
-
-</tr>
-<tr>
-<td valign="bottom">
-<img src="./0PMC_SVC1.png" width="100" height="100"><br>
-<sup>0PMC_SVC1.png</sup>
-</td>
-
-<td valign="bottom">
 <img src="./0PMC_SVC2.png" width="100" height="100"><br>
 <sup>0PMC_SVC2.png</sup>
 </td>
