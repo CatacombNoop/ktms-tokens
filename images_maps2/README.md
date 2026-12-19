@@ -176,6 +176,11 @@
 </td>
 
 <td valign="bottom">
+<img src="./Infernal_city_battlemap3.jpg" width="100" height="100"><br>
+<sup>Infernal_city_battlemap3.jpg</sup>
+</td>
+
+<td valign="bottom">
 <img src="./Jung.jpg" width="100" height="100"><br>
 <sup>Jung.jpg</sup>
 </td>
@@ -195,13 +200,13 @@
 <sup>JungCT1.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./JungCT2.jpg" width="100" height="100"><br>
 <sup>JungCT2.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./JungCT3.jpg" width="100" height="100"><br>
 <sup>JungCT3.jpg</sup>
@@ -227,13 +232,13 @@
 <sup>LAIR_DEEP_INFO2.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./LAIR_j.jpg" width="100" height="100"><br>
 <sup>LAIR_j.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./LAIR_REO.jpg" width="100" height="100"><br>
 <sup>LAIR_REO.jpg</sup>
@@ -259,13 +264,13 @@
 <sup>LAST ROOM.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./MASS_CITY.jpg" width="100" height="100"><br>
 <sup>MASS_CITY.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./MASS_CITY2.jpg" width="100" height="100"><br>
 <sup>MASS_CITY2.jpg</sup>
@@ -291,13 +296,13 @@
 <sup>Office_0.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./Office_1.jpg" width="100" height="100"><br>
 <sup>Office_1.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./OSN_Bunker_0_31x51.jpg" width="100" height="100"><br>
 <sup>OSN_Bunker_0_31x51.jpg</sup>
@@ -323,13 +328,13 @@
 <sup>OSN_Bunker_Office.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./OSN_Bunker_Str51x47.jpg" width="100" height="100"><br>
 <sup>OSN_Bunker_Str51x47.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./OSN_Bunker_Top.jpg" width="100" height="100"><br>
 <sup>OSN_Bunker_Top.jpg</sup>
@@ -355,13 +360,13 @@
 <sup>row-1-column-2.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./row-2-column-1.jpg" width="100" height="100"><br>
 <sup>row-2-column-1.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./row-2-column-2.jpg" width="100" height="100"><br>
 <sup>row-2-column-2.jpg</sup>
@@ -387,13 +392,13 @@
 <sup>SHIP_1.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./SHIP_1B.jpg" width="100" height="100"><br>
 <sup>SHIP_1B.jpg</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./SHIP_3.jpg" width="100" height="100"><br>
 <sup>SHIP_3.jpg</sup>
@@ -419,13 +424,13 @@
 <sup>TMNG0.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./TMNG1.png" width="100" height="100"><br>
 <sup>TMNG1.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./TMNG2.png" width="100" height="100"><br>
 <sup>TMNG2.png</sup>
@@ -451,6 +456,8 @@
 <sup>ZVND0.jpg</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./ZVND1.png" width="100" height="100"><br>
 <sup>ZVND1.png</sup>
