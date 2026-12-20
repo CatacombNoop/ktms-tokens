@@ -735,17 +735,22 @@
 </td>
 
 <td valign="bottom">
+<img src="./token_jsB.png" width="100" height="100"><br>
+<sup>token_jsB.png</sup>
+</td>
+
+<td valign="bottom">
 <img src="./TRADER.png" width="100" height="100"><br>
 <sup>TRADER.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./TRC0.png" width="100" height="100"><br>
 <sup>TRC0.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./TRC1.png" width="100" height="100"><br>
 <sup>TRC1.png</sup>
@@ -771,13 +776,13 @@
 <sup>WsS1.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./WsS1B.png" width="100" height="100"><br>
 <sup>WsS1B.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./WX0.png" width="100" height="100"><br>
 <sup>WX0.png</sup>
@@ -803,13 +808,13 @@
 <sup>WX4.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./WX5.png" width="100" height="100"><br>
 <sup>WX5.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./WX6.png" width="100" height="100"><br>
 <sup>WX6.png</sup>
@@ -835,13 +840,13 @@
 <sup>ZK1.png</sup>
 </td>
 
+</tr>
+<tr>
 <td valign="bottom">
 <img src="./ZKN.png" width="100" height="100"><br>
 <sup>ZKN.png</sup>
 </td>
 
-</tr>
-<tr>
 <td valign="bottom">
 <img src="./ztoken_gobbb.png" width="100" height="100"><br>
 <sup>ztoken_gobbb.png</sup>
